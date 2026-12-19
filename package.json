@@ -1,0 +1,16 @@
+{
+  "name": "alxorazmiyguliston",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Muhammad al Xorazmiy maktabi, Guliston filiali — maktab portali (Netlify)",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "test": "node test/smoke.mjs",
+    "build:demo": "esbuild src/web-entry.mjs --bundle --format=iife --minify --target=es2020 --outfile=public/demo-backend.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
